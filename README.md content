@@ -1,0 +1,86 @@
+# Netflix Content Analysis & Clustering
+
+## Project Overview
+
+This project focuses on analyzing Netflix content data using Python, Exploratory Data Analysis (EDA), data preprocessing, feature engineering, and Machine Learning clustering techniques.
+
+The objective is to explore patterns in Netflix movies and TV shows and group similar content using unsupervised machine learning.
+
+## Objectives
+
+- Analyze Netflix movies and TV shows.
+- Perform Exploratory Data Analysis (EDA).
+- Identify missing values and duplicate records.
+- Clean and preprocess the dataset.
+- Perform feature engineering.
+- Apply machine learning clustering techniques.
+- Visualize patterns and understand the resulting clusters.
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Google Colab
+- GitHub
+
+## Machine Learning Algorithms
+
+- K-Means Clustering
+- Elbow Method
+- Principal Component Analysis (PCA)
+
+*These are proposed implementation techniques for the project; confirm the final algorithms against your completed notebook.*
+
+## Project Workflow
+
+1. Data Collection
+2. Data Loading
+3. Data Exploration
+4. Data Cleaning
+5. Data Preprocessing
+6. Feature Engineering
+7. Feature Scaling and Encoding
+8. Optimal Cluster Selection
+9. K-Means Model Implementation
+10. Cluster Visualization
+11. Model Evaluation
+12. Results and Conclusion
+
+## Repository Structure
+
+```text
+data/       - Dataset information
+notebooks/  - Google Colab / Jupyter Notebook
+images/     - Project visualizations
+src/        - Python source code
+```
+
+## How to Run
+
+1. Clone this repository:
+
+   `git clone https://github.com/Shre20-create/netflix-content-analysis-clustering.git`
+
+2. Install the required libraries:
+
+   `pip install -r requirements.txt`
+
+3. Open the notebook in Jupyter Notebook or Google Colab.
+
+4. Upload the Netflix dataset.
+
+5. Run the notebook cells sequentially.
+
+## Expected Outcome
+
+The project aims to identify patterns and similarities among Netflix titles through data analysis and clustering. The final cluster interpretations should be added after running and evaluating the model.
+
+## Author
+
+Shreyas Rastogi
+
+GitHub: https://github.com/Shre20-create
