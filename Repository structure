@@ -1,0 +1,22 @@
+netflix-content-analysis-clustering/
+│
+├── README.md
+│
+├── data/
+│   └── README.md
+│
+├── notebooks/
+│   └── Netflix_Content_Analysis_Clustering.ipynb
+│
+├── images/
+│   ├── netflix_content_distribution.png
+│   ├── netflix_year_analysis.png
+│   ├── elbow_method.png
+│   └── cluster_visualization.png
+│
+├── src/
+│   └── clustering.py
+│
+├── requirements.txt
+│
+└── .gitignore
